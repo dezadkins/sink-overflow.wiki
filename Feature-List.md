@@ -1,22 +1,22 @@
 = Below is a list of features for this project
-1. Authentication
+## 1. Authentication
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in
-2. Questions
+## 2. Questions
 Users can view and submit questions
 Users can delete/edit their questions
-3. Answers
+## 3. Answers
 Users can view and submit answers
 User can delete/edit their answers.
-4. Upvote/Downvote
+## 4. Upvote/Downvote
 Users can upvote/downvote questions and answers.
 Users can visualize their vote as submitted in real time.
-5. Search
+## 5. Search
 Users can query questions.
 Users can query answers.
 Bonus: Users can query users/comments.
-6. Heroku Deployment
+## 6. Heroku Deployment
 Hosted on a live link that never sleeps
 Bonus: Question Feed
 Users can view top questions
