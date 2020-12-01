@@ -1,8 +1,8 @@
 = Below is a list of features for this project
 ## 1. Authentication
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in
 ## 2. Questions
 Users can view and submit questions
 Users can delete/edit their questions
